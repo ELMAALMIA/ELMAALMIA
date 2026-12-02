@@ -1,55 +1,76 @@
-# Hi, I am Ayoub El Maalmi
+<div align="center">
 
-## Java Full Stack Developer
-I build full stack applications and solve problems with clean code.
+# Hi, I'm Ayoub El Maalmi 👋
 
-## Tech Stack
+<a href="https://ayoub.elmaalmi.com/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F80000&center=true&vCenter=true&width=600&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+Angular+%7C+React;Cloud+apps+on+OCI+%26+AWS;Clean+code%2C+real+solutions" alt="Typing SVG" />
+</a>
 
-**Frontend**
+<p>
+  <a href="https://www.linkedin.com/in/ayoub-el-maalmi-8b274a1a1"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://medium.com/@ayoubelmaalmi"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" /></a>
+  <a href="https://ayoub.elmaalmi.com/"><img src="https://img.shields.io/badge/Portfolio-F80000?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="mailto:elmaalmiayoub@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat&logo=vuedotjs&logoColor=4FC08D)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=000)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=FFF)
+</div>
 
-**Backend**
+---
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=FFF)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=FFF)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=FFF)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=FFF)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=FFD43B)
+### 🧑‍💻 About me
 
-**Database**
+- ☕ Java Full Stack Developer — I build full stack applications and solve problems with clean code
+- ☁️ Focused on cloud-deployed apps, mainly **OCI** and **AWS**
+- 🏢 Software Engineer at **Cegedim** — cloud-native e-signature platform (Spring Boot microservices, Hexagonal Architecture, Kubernetes, Flowable BPMN)
+- 🔶 Previously at **Oracle** (Java Platform Group) — built an automated reporting service for Java Management Service on OCI
+- 🧩 Microservices, DDD & Ports/Adapters · RabbitMQ · Keycloak (OAuth2/OIDC) · Gravitee · SonarQube
+- 🏅 **Oracle Certified Professional — Java SE 17** · OCI Foundations Associate
+- 🎓 Master's in Software Quality — USMBA Fès
+- 🛠️ Side projects: [minispring](https://github.com/ELMAALMIA/minispring) (DI container explaining Spring internals), a JUnit-like test framework, a custom security layer with Apache Shiro
+- ✍️ Writing about architecture and testing on Medium — **25K+ views**
+- 🌍 Open to backend & cloud-native roles in **Morocco** and **Europe** (on-site, hybrid, remote)
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=FFF)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=FFF)
-![Oracle DB](https://img.shields.io/badge/Oracle%20DB-F80000?style=flat&logo=oracle&logoColor=FFF)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=FFF)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=FFF)
+---
 
-**Tools**
+### 🛠️ Tech Stack
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=FFF)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=FFF)
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat&logo=gitlab&logoColor=FFF)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=FFF)
-![OCI](https://img.shields.io/badge/OCI-F80000?style=flat&logo=oracle&logoColor=FFF)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=FF9900)
+<div align="center">
 
-## Writing
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=angular,react,vue,js,ts" />
 
-I write on Medium at [@ayoubelmaalmi](https://medium.com/@ayoubelmaalmi). I have over 25K views.
+**Backend**<br/>
+<img src="https://skillicons.dev/icons?i=java,kotlin,spring,nodejs,py" />
 
-**Top articles**
-- Hexagonal Architecture in Java, 10K views
-- End to End Testing Strategies, 8K views
-- Hadoop and Docker Integration, 7K views
+**Database**<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" />
+<img src="https://img.shields.io/badge/Oracle%20DB-F80000?style=for-the-badge&logo=oracle&logoColor=white" height="48" />
 
-## Contact
+**DevOps & Cloud**<br/>
+<img src="https://skillicons.dev/icons?i=docker,git,gitlab,jenkins,aws" />
+<img src="https://img.shields.io/badge/OCI-F80000?style=for-the-badge&logo=oracle&logoColor=white" height="48" />
 
-- LinkedIn: [EL MAALMI Ayoub](https://www.linkedin.com/in/ayoub-el-maalmi-8b274a1a1)
-- Medium: [@ayoubelmaalmi](https://medium.com/@ayoubelmaalmi)
-- Email: [elmaalmiayoub@gmail.com](mailto:elmaalmiayoub@gmail.com)
-- Portfolio: [El Maalmi Ayoub](ayoub.elmaalmi.com/)
+</div>
+
+---
+
+### ✍️ Top Articles on Medium
+
+| Article | Views |
+|---|---|
+| 🏛️ Hexagonal Architecture in Java | **10K** |
+| 🧪 End to End Testing Strategies | **8K** |
+| 🐘 Hadoop and Docker Integration | **7K** |
+
+➡️ More on [medium.com/@ayoubelmaalmi](https://medium.com/@ayoubelmaalmi)
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ELMAALMIA&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ELMAALMIA&layout=compact&theme=tokyonight&hide_border=true" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=ELMAALMIA&theme=tokyonight&hide_border=true" />
+</div>
