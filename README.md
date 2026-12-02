@@ -3,7 +3,7 @@
 # Hi, I'm Ayoub El Maalmi 👋
 
 <a href="https://ayoub.elmaalmi.com/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F80000&center=true&vCenter=true&width=600&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+Angular+%7C+React;Cloud+apps+on+OCI+%26+AWS;Clean+code%2C+real+solutions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F80000&center=true&vCenter=true&width=600&lines=Forward+Deployed+Engineer;Java+Full+Stack+Developer;Spring+Boot+%7C+Angular+%7C+React;Cloud+apps+on+OCI+%26+AWS;Clean+code%2C+real+solutions" alt="Typing SVG" />
 </a>
 
 <p>
@@ -19,6 +19,7 @@
 
 ### 🧑‍💻 About me
 
+- 🚀 **Forward Deployed Engineer** — I work close to clients, turn their needs into working software and ship it to production
 - ☕ Java Full Stack Developer — I build full stack applications and solve problems with clean code
 - ☁️ Focused on cloud-deployed apps, mainly **OCI** and **AWS**
 - 🏢 Software Engineer at **Cegedim** — cloud-native e-signature platform (Spring Boot microservices, Hexagonal Architecture, Kubernetes, Flowable BPMN)
